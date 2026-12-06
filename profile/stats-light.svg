@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">nekoze&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  : 4799, Total PRs: 779, Total Issues: 221, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  : 4802, Total PRs: 779, Total Issues: 221, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 85.1466031788767;
+        stroke-dashoffset: 85.14347752482045;
       }
     }
   
